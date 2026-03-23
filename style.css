@@ -1,0 +1,89 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #eef2f3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* പ്രിവ്യൂ ഏരിയ */
+#poster-area {
+    position: relative;
+    width: 1080px; 
+    height: 1350px;
+    background-color: white;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    /* സ്ക്രീനിൽ വലുതായി കാണാതിരിക്കാൻ സൂം കുറയ്ക്കാം */
+    zoom: 0.4; 
+}
+
+#frame-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.user-photo-container {
+    position: absolute;
+    top: 650px;  /* ഫ്രെയിമിലെ സുതാര്യമായ ഭാഗത്തേക്ക് അഡ്ജസ്റ്റ് ചെയ്യുക */
+    left: -250px;
+    width: 980px; 
+    height: 900px;
+    z-index: 5;
+}
+.crop-box {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+}
+
+.crop-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* important */
+}
+
+#preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#display-name {
+    position: absolute;
+    bottom: 270px; /* പേര് വരേണ്ട സ്ഥാനം */
+    left: -350px;
+    width: 100%;
+    z-index: 15;
+    font-size: 35px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+}

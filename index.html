@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Frame Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>ഫോട്ടോ ഫ്രെയിം മേക്കർ</h2>
+        
+        <div class="controls">
+            <input type="file" id="imagePicker" accept="image/*">
+            <input type="text" id="nameInput" placeholder="പേര് ഇവിടെ ടൈപ്പ് ചെയ്യുക">
+            <button id="downloadBtn">Download Image</button>
+        </div>
+
+        <div id="poster-area">
+            <div class="user-photo-container">
+                <img id="preview-img" src="" alt="">
+            </div>
+
+            <img id="frame-overlay" src="convocation.png" alt="Frame">
+            <div class="crop-box">
+    <img src="photo.jpg">
+</div>
+
+            <div id="display-name">നിങ്ങളുടെ പേര്</div>
+        </div>
+    </div>
+
+    <canvas id="mainCanvas" style="display:none;"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
